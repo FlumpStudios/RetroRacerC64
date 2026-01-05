@@ -1,0 +1,532 @@
+
+******* 111 Label(s) *******
+~~~done_check{00030} = $12A7 
+~~~done_check{00032} = $12E2 
+~~~done_check{00034} = $132C 
+~~~done_check{00036} = $1376 
+~~~done_check{00038} = $13C0 
+~~~done{00056} = $1509 
+~~~done{00057} = $151A 
+~~~has_collided{00030} = $12A5 
+~~~has_collided{00032} = $12CF 
+~~~has_collided{00034} = $1319 
+~~~has_collided{00036} = $1363 
+~~~has_collided{00038} = $13AD 
+~~~has_not_collided{00030} = $12A0 
+~~~has_not_collided{00032} = $12CA 
+~~~has_not_collided{00034} = $1314 
+~~~has_not_collided{00036} = $135E 
+~~~has_not_collided{00038} = $13A8 
+~~~read_char_loop{00056} = $14FD 
+~~~read_char_loop{00057} = $150E 
+~~~skip_death_animations{00153} = $1E09 
+~~~skip_death_animations{00154} = $1E3B 
+~~~skip_death_animations{00156} = $1E74 
+~~~skip_death_animations{00157} = $1EA6 
+~~~skip_death_animations{00159} = $1EDF 
+~~~skip_death_animations{00160} = $1F11 
+~~~skip_death_animations{00162} = $1F4A 
+~~~skip_death_animations{00163} = $1F7C 
+~~~update_pointer{00153} = $1E15 
+~~~update_pointer{00154} = $1E47 
+~~~update_pointer{00156} = $1E80 
+~~~update_pointer{00157} = $1EB2 
+~~~update_pointer{00159} = $1EEB 
+~~~update_pointer{00160} = $1F1D 
+~~~update_pointer{00162} = $1F56 
+~~~update_pointer{00163} = $1F88 
+~~~update_score{00032} = $12DF 
+~~~update_score{00034} = $1329 
+~~~update_score{00036} = $1373 
+~~~update_score{00038} = $13BD 
+add_to_score = $158B 
+animate_sprite_1 = $1DD0 
+animate_sprite_2 = $1E4E 
+animate_sprite_3 = $1EB9 
+animate_sprite_4 = $1F24 
+bank_chain = $1557 
+check_any_hit = $13DC 
+check_bullet_collision = $12B2 
+check_enemy_colliding_with_city = $1239 
+check_joystick_input = $19CC 
+CHECK_PLAYER_BULLET_HIT_ENEMY = $13E9 
+check_player_collided_with_bullet = $125C 
+clear = $37BA 
+clear_game_over = $1186 
+clear_print_press = $150C 
+end_of_level = $10E1 
+fire_bullets = $1B36 
+fire_enemy_bullet = $1F8F 
+fire_from_robot = $1B47 
+fire_from_UFO = $1B66 
+flash_loop = $14F4 
+flash_player = $1B86 
+gameplay_loop = $100E 
+handle_enemy_hit_by_bullet = $154A 
+handle_player_input = $199E 
+inc_chain = $15A0 
+initiate_game = $100B 
+is_off_screen = $1774 
+kill_sound = $1220 
+loop_menu = $14F1 
+main = $1008 
+main_menu_loop = $14C4 
+move_enemy = $1BB0 
+move_enemy_3 = $1CF0 
+move_enemy_4 = $1D66 
+move_enemy_bullet = $1B9B 
+move_enemy2_hori = $1C88 
+move_enemy2_vert = $1C2E 
+play_death_sound = $11D0 
+play_explosion_sound = $11B5 
+play_fire_sound = $11FA 
+press_to_continue = $37A0 
+print_key_press = $14FB 
+random = $1529 
+recharge_bullets = $10BD 
+reset_all_enemies = $1A7A 
+reset_background_border_colour = $1520 
+reset_chain = $157B 
+reset_enemy_1_sprites = $1A94 
+reset_enemy_2_sprites = $1AA0 
+reset_enemy_3_sprites = $1AAB 
+reset_enemy_4_sprites = $1AB7 
+reset_enemy_bullet = $1A8A 
+return = $1B85 
+run_collision_checks = $1226 
+run_death = $1436 
+run_game_initiation = $1826 
+run_menu = $14AD 
+run_menu_init = $1788 
+run_script = $161B 
+run_sounds = $1193 
+set_player_colour = $1048 
+set_sprite_1_animation_to_astroid = $1E1C 
+set_sprite_2_animation_to_ufo = $1E87 
+set_sprite_3_animation_to_astroid = $1EF2 
+set_sprite_4_animation_to_astroid = $1F5D 
+update_bullet_UI = $107E 
+update_bullet_UI_colour = $1095 
+update_colour = $151D 
+update_display = $15B7 
+update_enemies = $1AC3 
+update_road = $1042 
+
+******* 42 Unused label(s) *******
+@anim_robot
+@call_enemy2_vert
+@call_move_enemy_3
+@call_move_enemy_4
+@check_enemy_2_collision
+@check_enemy_3_collision
+@check_enemy_4_collision
+@check_high
+@checkLow
+@colliding_with_city
+@complete_joy_check
+@complete_update
+@do
+@done
+@done
+@done
+@done
+@done
+@done
+@done
+@done
+@done
+@done
+@done_flash
+@draw_game_over
+@draw_menu
+@exit
+@exit
+@exit
+@exit
+@exit
+@exit
+@exit
+@exit
+@exit
+@exit
+@finish
+@fire_direction_complete
+@flash_background
+@full_frame_skip
+@handle_expolsion_sound
+@handle_fires_sound
+@handle_flip_shot
+@has_bullet
+@has_not_collided
+@hori_check
+@input_down_check
+@input_fire_check
+@input_left_check
+@input_right_check
+@input_up_check
+@jmp_to_death
+@kill
+@kill_player
+@left
+@left
+@left
+@level1
+@level10
+@level2
+@level3
+@level4
+@level5
+@level6
+@level7
+@level8
+@level9
+@loop
+@loop
+@loop
+@move_astroid_down
+@move_astroid_down
+@move_astroid_down
+@move_down
+@move_down
+@move_down
+@move_down
+@move_down
+@move_hori
+@move_hori
+@move_hori
+@move_left
+@move_muncher_down
+@move_muncher_left
+@move_muncher_right
+@move_muncher_up
+@move_right
+@move_ufo_down
+@move_ufo_up
+@moveDown
+@moveLeft
+@moveRight
+@moveUp
+@no_bullet
+@no_bullets
+@nobullet
+@one_bullet
+@play_end_sound
+@recharge
+@reset
+@reset_chain
+@reset_death
+@ret
+@return
+@return
+@right
+@right
+@right
+@run_level10
+@run_level2
+@run_level3
+@run_level4
+@run_level5
+@run_level6
+@run_level7
+@run_level8
+@run_level9
+@set_bounced_false
+@set_bounced_true
+@set_bullet_as_not_firing
+@set_player_colour_to_not_shooting
+@setEnemy1ToVar1
+@setEnemy2ToVar1
+@setEnemy3ToVar1
+@setEnemy4ToVar1
+@setSecondFrame
+@single_frame_skip
+@skip
+@skip
+@skip_d
+@skip_no_frame
+@skip_no_frame
+@skip_u
+@true
+@turn_end_of_level_off
+@update_display_local
+~~~done_check{00030}
+~~~done_check{00032}
+~~~done_check{00034}
+~~~done_check{00036}
+~~~done_check{00038}
+~~~done{00056}
+~~~done{00057}
+~~~has_collided{00030}
+~~~has_collided{00032}
+~~~has_collided{00034}
+~~~has_collided{00036}
+~~~has_collided{00038}
+~~~has_not_collided{00030}
+~~~has_not_collided{00032}
+~~~has_not_collided{00034}
+~~~has_not_collided{00036}
+~~~has_not_collided{00038}
+~~~read_char_loop{00056}
+~~~read_char_loop{00057}
+~~~skip_death_animations{00153}
+~~~skip_death_animations{00154}
+~~~skip_death_animations{00156}
+~~~skip_death_animations{00157}
+~~~skip_death_animations{00159}
+~~~skip_death_animations{00160}
+~~~skip_death_animations{00162}
+~~~skip_death_animations{00163}
+~~~update_pointer{00153}
+~~~update_pointer{00154}
+~~~update_pointer{00156}
+~~~update_pointer{00157}
+~~~update_pointer{00159}
+~~~update_pointer{00160}
+~~~update_pointer{00162}
+~~~update_pointer{00163}
+~~~update_score{00032}
+~~~update_score{00034}
+~~~update_score{00036}
+~~~update_score{00038}
+check_joystick_input
+is_off_screen
+update_enemies
+
+******* 184 Variable(s) *******
+A  = $0001
+ANDROID_ENEMY_F1_SPRITE_VALUE  = $003B
+ANDROID_ENEMY_RESET_FRAME  = $003E
+ANDROID_X_SPEED_ADDRESS  = $C035
+ANDROID_Y_SPEED_ADDRESS  = $C037
+ANIMATION_TIMER_ADDRESS  = $0076
+ASTROID_ENEMY_F1_SPRITE_VALUE  = $0036
+ASTROID_ENEMY_RESET_FRAME  = $0038
+ASTROID_Y_SPEED_ADDRESS  = $C022
+B  = $0002
+BACKGROUND_COLOUR_LOCATION  = $D021
+BITER_ENEMY_F1_SPRITE_VALUE  = $002D
+BITER_ENEMY_RESET_FRAME  = $002F
+Black  = $0000
+Blue  = $0006
+BORDER_COLOUR_LOCATION  = $D020
+Brown  = $0009
+BULLET_DIRECTION_LOCATION  = $0079
+BULLET_IS_FIRING_LOCATION  = $0078
+BULLET_MOVE_SPEED  = $000A
+BULLET_RECHARGE_SPEED  = $000A
+BULLET_UI_START_ADDRESS  = $073F
+BULLET_X_ADDRESS_LOW  = $D004
+BULLET_Y_ADDRESS  = $D005
+BULLETS_AVAILABLE  = $C04F
+C  = $0003
+CHAIN_ADDRESS  = $C004
+CHAIN_INCREASE_AMOUNT  = $000A
+CITY_COLLISION_Y  = $00B1
+ClearBlock  = $0020
+COLLISION_TAKEN_PLACE_ADDRESS  = $007E
+COLOUR_RAM  = $D800
+CURRENT_LEVEL  = $C053
+Cyan  = $0003
+D  = $0004
+DarkGray  = $000B
+DEATH_SOUND_PITCH  = $C04A
+DEATH_TIMER_LOW  = $C006
+DOWN  = $0001
+E  = $0005
+END_OF_LEVEL_TIME  = $00A0
+END_OF_LEVEL_TIMER  = $C052
+ENEMIES_KILLED_LOW  = $C028
+ENEMY_1_CURRENT_FRAME_ADDRESS  = $07FB
+ENEMY_1_ENABLED_MASK  = $0008
+ENEMY_1_SPRITE_ADDRESS  = $07FB
+ENEMY_1_VARIATION  = $C012
+ENEMY_1_X_ADDRESS  = $D006
+ENEMY_1_Y_ADDRESS  = $D007
+ENEMY_2_CURRENT_FRAME_ADDRESS  = $07FC
+ENEMY_2_ENABLED_MASK  = $0010
+ENEMY_2_SPRITE_ADDRESS  = $07FC
+ENEMY_2_VARIATION  = $C014
+ENEMY_2_X_ADDRESS  = $D008
+ENEMY_2_Y_ADDRESS  = $D009
+ENEMY_3_CURRENT_FRAME_ADDRESS  = $07FD
+ENEMY_3_ENABLED_MASK  = $0020
+ENEMY_3_SPRITE_ADDRESS  = $07FD
+ENEMY_3_VARIATION  = $C016
+ENEMY_3_X_ADDRESS  = $D00A
+ENEMY_3_Y_ADDRESS  = $D00B
+ENEMY_4_CURRENT_FRAME_ADDRESS  = $07FF
+ENEMY_4_ENABLED_MASK  = $0080
+ENEMY_4_SPRITE_ADDRESS  = $07FF
+ENEMY_4_VARIATION  = $C039
+ENEMY_4_X_ADDRESS  = $D00E
+ENEMY_4_Y_ADDRESS  = $D00F
+ENEMY_BULLET_COLOUR  = $0006
+ENEMY_BULLET_ENABLED_MASK  = $0040
+ENEMY_BULLET_IS_FIRING_ADDRESS  = $007A
+ENEMY_BULLET_MAX_Y  = $00DF
+ENEMY_BULLET_SPEED  = $0002
+ENEMY_BULLET_SPRITE_ADDRESS  = $07FE
+ENEMY_BULLET_SPRITE_VALUE  = $0038
+ENEMY_BULLET_X  = $D00C
+ENEMY_BULLET_Y  = $D00D
+ENEMY_BULLET_Y_SPEED_ADDRESS  = $C033
+ENEMY_COLOUR  = $0006
+ENEMY_FRAME_COLLISION_PARAM  = $007C
+ENEMY_HIT_COLLISION_PARAM  = $007F
+ENEMY_X_ADDRESS_COLLISION_PARAM  = $007B
+ENEMY1_HIT  = $C008
+ENEMY2_HIT  = $C00A
+ENEMY3_HIT  = $C00C
+ENEMY4_HIT  = $C03B
+EXPLOSION_COUNTER  = $C03D
+EXPLOSION_F1_SPRITE_VALUE  = $002F
+EXPLOSION_PITCH  = $C03E
+EXPLOSION_RESET_FRAME  = $0032
+EXTRA_LIFE_AWARDED  = $C04E
+F  = $0006
+FALSE  = $0000
+FIRE_SOUND_COUNTER  = $C04C
+FIRE_SOUND_PITCH  = $C04D
+G  = $0007
+GAMEPLAY_TIMER_ADDRESS  = $0077
+Green  = $0005
+H  = $0008
+HI_SCORE_ADDRESS_HIGH  = $C00E
+HI_SCORE_ADDRESS_LOW  = $C010
+I  = $0009
+IS_IN_END_OF_LEVEL  = $C051
+J  = $000A
+K  = $000B
+L  = $000C
+LEVEL_END_PITCH  = $C054
+LightBlue  = $000E
+LightGray  = $000F
+LightGreen  = $000D
+LightRed  = $000A
+LIVES_ADDRESS  = $C002
+M  = $000D
+MAX_BULLETS  = $0007
+MAX_CHAIN  = $00C8
+MediumGray  = $000C
+MENU_FLASH  = $C01A
+MUNCHER_1_HAS_BOUNCED_ADDRESS  = $C01C
+MUNCHER_ENEMY_F1_SPRITE_VALUE  = $0032
+MUNCHER_ENEMY_RESET_FRAME  = $0035
+MUNCHER_X_SPEED_ADDRESS  = $C01E
+MUNCHER_Y_SPEED_ADDRESS  = $C020
+N  = $000E
+O  = $000F
+Orange  = $0008
+P  = $0010
+PLAYER_ADDRESS  = $07F8
+PLAYER_BULLET_SPRITE_ADDRESS  = $07FA
+PLAYER_BULLET_SPRITE_VALUE  = $002A
+PLAYER_FLIPPED_LOCATION  = $0002
+PLAYER_FRAME_1_VALUE  = $0028
+PLAYER_FRAME_2_VALUE  = $0029
+PLAYER_HALF_SPEED  = $0002
+PLAYER_IN_DEATH_STATE  = $C018
+PLAYER_MAX_X  = $00E6
+PLAYER_MAX_Y  = $00B4
+PLAYER_MIN_X  = $001E
+PLAYER_MIN_Y  = $0058
+PLAYER_MOVE_SPEED  = $0004
+PLAYER_SHOT_LIMIT  = $00C8
+PLAYER_X_ADDRESS_LOW  = $D000
+PLAYER_Y_ADDRESS  = $D001
+Purple  = $0004
+Q  = $0011
+R  = $0012
+RANDOMISER_HIGH  = $C02F
+RANDOMISER_LOW  = $C02E
+RECHARGE_TIMER  = $C050
+Red  = $0002
+RESET_BOTTOM_POSITION  = $00FF
+RESET_TOP_POSITION  = $0019
+ROBOT_ENEMY_F1_SPRITE_VALUE  = $002B
+ROBOT_ENEMY_RESET_FRAME  = $002D
+ROBOT_X_SPEED_ADDRESS  = $C024
+ROBOT_Y_SPEED_ADDRESS  = $C026
+S  = $0013
+SB  = $D418
+SCORE_ADDRESS_HIGH  = $C001
+SCORE_ADDRESS_LOW  = $C000
+SND  = $D400
+SPRITE_ENABLED_ADDRESS  = $D015
+T  = $0014
+TEMP1  = $0073
+TEMP2  = $0074
+TEMP3  = $0075
+TEMP4  = $007D
+tgt_c64  = $0001
+TRUE  = $0001
+U  = $0015
+UFO_ENEMY_F1_SPRITE_VALUE  = $0039
+UFO_ENEMY_RESET_FRAME  = $003B
+UFO_X_SPEED_ADDRESS  = $C02A
+UFO_Y_SPEED_ADDRESS  = $C02C
+UI_HAS_BULLET  = $0051
+UI_NO_BULLET  = $0057
+UP  = $0000
+V  = $0016
+VRAM_END_ADDRESS  = $0800
+VRAM_START_ADDRESS  = $0400
+W  = $0017
+White  = $0001
+X  = $0018
+Y  = $0019
+Yellow  = $0007
+Z  = $001A
+******* -85 Unused variables(s) *******
+B
+BITER_ENEMY_F1_SPRITE_VALUE
+BITER_ENEMY_RESET_FRAME
+Blue
+Brown
+BULLET_UI_START_ADDRESS
+COLOUR_RAM
+Cyan
+D
+DarkGray
+DOWN
+ENEMY_BULLET_SPEED
+ENEMY_FRAME_COLLISION_PARAM
+ENEMY_HIT_COLLISION_PARAM
+ENEMY_X_ADDRESS_COLLISION_PARAM
+EXPLOSION_F1_SPRITE_VALUE
+EXPLOSION_RESET_FRAME
+F
+G
+Green
+H
+I
+J
+K
+LEVEL_END_PITCH
+LightBlue
+LightGray
+LightGreen
+LightRed
+MediumGray
+MENU_FLASH
+N
+Orange
+PLAYER_HALF_SPEED
+Purple
+Q
+R
+Red
+S
+SB
+SND
+tgt_c64
+U
+UP
+VRAM_END_ADDRESS
+VRAM_START_ADDRESS
+White
+X
+Y
+Yellow
+Z
+

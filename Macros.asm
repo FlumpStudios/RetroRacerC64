@@ -251,9 +251,6 @@ defm CHECK_IF_ENEMY_HAS_COLLIDED_WITH_BULLET ; (ENEMY_HIT, ENEMY X ADDRESS, FRAM
         lda #EXPLOSION_F1_SPRITE_VALUE ; set robot frame to explosion
         sta /3
         
-        ; Skip chain increase if at max chain
-        jsr inc_chain
-        
 @update_score
         jsr add_to_score
 

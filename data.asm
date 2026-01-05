@@ -22,6 +22,7 @@
         BYTE 181, 235,  94
         BYTE  53, 195,  92
         BYTE  15, 192, 252
+        BYTE 0
 
 ; Player anim frame 2
         BYTE   0,   0,   0
@@ -45,6 +46,8 @@
         BYTE 181, 235,  94
         BYTE  53, 195,  92
         BYTE  63,   3, 240
+        BYTE 0
+
 ; bullet
 ; Sprite #1
         BYTE   0,   0,   0
@@ -68,6 +71,7 @@
         BYTE   0,   0,   0
         BYTE   0,   0,   0
         BYTE   0,   0,   0
+        BYTE 0
 
 
 

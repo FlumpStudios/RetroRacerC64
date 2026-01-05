@@ -237,14 +237,12 @@ run_game_initiation
         sta TEMP2
         sta TEMP3
         sta SCORE_ADDRESS_HIGH
-        sta CHAIN_ADDRESS     
                        
         sta DEATH_TIMER_LOW
         sta ANIMATION_TIMER_ADDRESS
         sta GAMEPLAY_TIMER_ADDRESS
         sta BULLET_DIRECTION_LOCATION
         sta SCORE_ADDRESS_LOW   
-        sta RECHARGE_TIMER
         sta IS_IN_END_OF_LEVEL
         sta END_OF_LEVEL_TIMER
         sta BACKGROUND_COLOUR_LOCATION
@@ -297,14 +295,10 @@ run_game_initiation
         jsr reset_all_enemies
 
         
-        lda #MAX_BULLETS
-        sta BULLETS_AVAILABLE
-
         ;================================
         ;       SETUP HUD TEXT
         ;================================       
         PRINT_DEBUG_16 #31,#12,SCORE_ADDRESS_HIGH, SCORE_ADDRESS_LOW 
         PRINT_DEBUG #33,#22,LIVES_ADDRESS         
-        PRINT_DEBUG #31,#15, CHAIN_ADDRESS
         PRINT_DEBUG_16 #31,#7,HI_SCORE_ADDRESS_HIGH, HI_SCORE_ADDRESS_LOW
         

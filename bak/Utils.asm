@@ -31,59 +31,20 @@ handle_enemy_hit_by_bullet
         rts
 
 
-bank_chain
-        clc
-        lda SCORE_ADDRESS_LOW 
-        adc CHAIN_ADDRESS        
-        sta SCORE_ADDRESS_LOW
-        lda SCORE_ADDRESS_HIGH
-        adc #$00
-        sta SCORE_ADDRESS_HIGH  
-        lda #TRUE
-        sta COLLISION_TAKEN_PLACE_ADDRESS
-        IF_MORE_THAN CHAIN_ADDRESS, #1, reset_chain
-        jsr reset_chain
-        jsr update_display
-        rts
-
-reset_chain
-        DRAW_CHAR #ClearBlock, 632
-        DRAW_CHAR #48, 631
-        lda #0
-        sta CHAIN_ADDRESS
-        rts
-
 add_to_score
         clc
-        lda SCORE_ADDRESS_LOW 
-        ;adc CHAIN_ADDRESS        
-        adc BULLETS_AVAILABLE
+        inc SCORE_ADDRESS_LOW 
         adc #1
         sta SCORE_ADDRESS_LOW
         lda SCORE_ADDRESS_HIGH
-        adc #$00
+        adc #0
         sta SCORE_ADDRESS_HIGH  
         rts
-        
-inc_chain        
-        lda BULLETS_AVAILABLE
-        cmp #0
-        beq @done
-
-        lda CHAIN_ADDRESS
-        cmp #MAX_CHAIN
-        beq @done
-        lda CHAIN_ADDRESS
-        adc #CHAIN_INCREASE_AMOUNT
-        sta CHAIN_ADDRESS
-
-
 @done        
         rts
 
 update_display
         PRINT_DEBUG_16 #31,#12,SCORE_ADDRESS_HIGH, SCORE_ADDRESS_LOW
-        PRINT_DEBUG #31,#15, CHAIN_ADDRESS  
         ldx #0 ; Reset the x register
         lda #FALSE
         sta COLLISION_TAKEN_PLACE_ADDRESS ; Reset temp 3 that we used to see if any collisions happened

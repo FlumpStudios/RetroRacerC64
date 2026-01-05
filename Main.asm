@@ -40,17 +40,31 @@ gameplay_loop
         jsr run_collision_checks  
         jsr run_sounds        
         jsr run_script
-        jsr set_player_colour
-        jsr update_bullet_UI
-        jsr recharge_bullets
-        jsr update_bullet_UI_colour
-        jsr update_road
-        jmp gameplay_loop
-
+        jsr animate_player
+        jmp update_road
+    
 @jmp_to_death ; HACK: run_death sbr too far away
         jmp run_death
 
 
+animate_player
+       lda GAMEPLAY_TIMER_ADDRESS
+       and #4
+       bne @alt
+       lda #PLAYER_FRAME_1_VALUE
+       sta PLAYER_ADDRESS
+       jmp @close
+               
+@alt
+       lda #PLAYER_FRAME_2_VALUE
+       sta PLAYER_ADDRESS
+
+@close
+        rts
+
+;-------------------
+;- Scroll the road -
+;-------------------
 update_road
         clc
         lda ROAD_OFFSET_ADDRESS 
@@ -82,7 +96,7 @@ update_road
         
 @done
         ldx #$28
-        rts
+        jmp gameplay_loop
 
 @reset_road
         lda #28
@@ -90,97 +104,6 @@ update_road
         jmp gameplay_loop
 
 
-set_player_colour
-        IF_MORE_THAN PLAYER_Y_ADDRESS, #PLAYER_SHOT_LIMIT, @set_player_colour_to_not_shooting
-        lda #0
-        sta BORDER_COLOUR_LOCATION        
-        lda BULLETS_AVAILABLE
-        cmp #0
-        beq @no_bullets        
-        lda #$01
-        sta $d027
-        rts        
-
-@set_player_colour_to_not_shooting
-        IF_EQUEL BULLETS_AVAILABLE, #MAX_BULLETS, @exit
-        inc BORDER_COLOUR_LOCATION
-        jsr bank_chain
-        lda #$06
-        sta $d027
-        rts
-@exit
-        lda #0
-        sta BORDER_COLOUR_LOCATION        
-        rts
-
-@no_bullets
-        inc $d027
-        rts
-
-
-update_bullet_UI
-        ldx #0
-        
-@loop
-        cpx BULLETS_AVAILABLE
-        bcc @has_bullet
-
-@no_bullet
-        lda #UI_NO_BULLET
-        jmp @do
-
-@has_bullet
-        lda #UI_HAS_BULLET
-
-@do
-
-        sta BULLET_UI_START_ADDRESS,x
-        inx
-        cpx #MAX_BULLETS
-        bne @loop
-        rts
-
-update_bullet_UI_colour
-        ldx #0
-        IF_EQUEL BULLETS_AVAILABLE, #0, @nobullet
-        IF_EQUEL BULLETS_AVAILABLE, #1, @one_bullet
-        lda #YELLOW
-        jmp @loop
-
-@one_bullet
-        lda #RED     
-        jmp @loop
-
-@nobullet
-        lda COLOUR_RAM + 831
-        adc #1        
-@loop        
-        sta COLOUR_RAM + 831 ,x
-        inx
-        cpx #MAX_BULLETS
-        bne @loop
-        rts
-        
-
-
-; ////////////////
-; RECHARGE BULLETS
-; ////////////////
-recharge_bullets
-        inc RECHARGE_TIMER
-        IF_LESS_THAN RECHARGE_TIMER, #BULLET_RECHARGE_SPEED, @done
-        lda #0
-        sta RECHARGE_TIMER
-        IF_MORE_THAN BULLETS_AVAILABLE, #MAX_BULLETS, @done
-        IF_MORE_THAN PLAYER_Y_ADDRESS, #PLAYER_SHOT_LIMIT,@recharge   
-        jmp @done
-
-
-@recharge
-        inc BULLETS_AVAILABLE      
-
-@done
-        rts
 
 ; ////////////
 ; END OF LEVEL

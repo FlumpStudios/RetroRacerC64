@@ -118,37 +118,6 @@ defm IF_MORE_THAN ;(value, value to compare to, location to jump to if true)
         bcs /3 ;If carry flag has been set after comparison then branch
 endm
 
-
-
-defm FLASH_STARS
-
-        ldx #$0
-@loop
-        lda /1,x
-        cmp #$60        
-        beq @set_to_off
-
-        cmp #$5E        
-        beq @set_to_on    
-        
-        jmp @skip
-
-@set_to_off     
-        lda #$5E
-        sta /1,x
-        jmp @skip
-
-@set_to_on
-        lda #$60
-        sta /1,x        
-        
-@skip
-        inx
-        cpx #254
-        bne @loop        
-endm
-
-
 ;----------------------------------------
 ;    PRINT NULL TERMINATING STRING            
 ;----------------------------------------
@@ -281,9 +250,6 @@ defm CHECK_IF_ENEMY_HAS_COLLIDED_WITH_BULLET ; (ENEMY_HIT, ENEMY X ADDRESS, FRAM
         
         lda #EXPLOSION_F1_SPRITE_VALUE ; set robot frame to explosion
         sta /3
-        
-        ; Skip chain increase if at max chain
-        jsr inc_chain
         
 @update_score
         jsr add_to_score

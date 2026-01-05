@@ -1,5 +1,4 @@
 run_collision_checks
-        jsr check_enemy_colliding_with_city
         jsr check_player_collided_with_bullet        
         jsr check_any_hit
         
@@ -8,23 +7,6 @@ run_collision_checks
         jsr check_bullet_collision     
 @exit
         rts
-
-
-
-;=========================================
-;      CHECK ENEMIES COLLIDING WITH CITY
-;=========================================
-check_enemy_colliding_with_city
-        IF_MORE_THAN ENEMY_1_Y_ADDRESS, #CITY_COLLISION_Y,@colliding_with_city
-        IF_MORE_THAN ENEMY_2_Y_ADDRESS, #CITY_COLLISION_Y,@colliding_with_city
-        IF_MORE_THAN ENEMY_3_Y_ADDRESS, #CITY_COLLISION_Y,@colliding_with_city
-        IF_MORE_THAN ENEMY_4_Y_ADDRESS, #CITY_COLLISION_Y,@colliding_with_city
-        rts
-        
-@colliding_with_city
-        SET_PLAYER_TO_DEATH_STATE
-        rts
-
 
 ;============================
 ;      PLAYER COLLISIONS
